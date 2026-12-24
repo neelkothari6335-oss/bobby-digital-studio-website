@@ -1,0 +1,6 @@
+import type {Metadata,Viewport} from "next";
+import "./globals.css";
+import {Header,Footer,WhatsApp} from "@/components/site";
+export const metadata:Metadata={metadataBase:new URL("https://neelkothari6335-oss.github.io/bobby-digital-studio-website/"),title:{default:"Bobby Digital Studio | Photography & Videography in Ahmedabad",template:"%s | Bobby Digital Studio Ahmedabad"},description:"Bobby Digital Studio in Chandlodiya, Ahmedabad — wedding photography, candid photography, videography, event coverage, portraits, portfolios and digital photo studio services. Enquire on WhatsApp.",keywords:["Bobby Digital Studio","Bobby Studio Ahmedabad","photographer in Chandlodiya","wedding photographer Ahmedabad","videography Ahmedabad","photo studio Ahmedabad"],openGraph:{type:"website",locale:"en_IN",siteName:"Bobby Digital Studio",title:"Bobby Digital Studio | Photography & Videography in Ahmedabad",description:"Photography and visual storytelling for the moments that matter."},robots:{index:true,follow:true,googleBot:{index:true,follow:true,"max-image-preview":"large","max-snippet":-1,"max-video-preview":-1}}};
+export const viewport:Viewport={width:"device-width",initialScale:1,themeColor:"#f7f5f1"};
+export default function RootLayout({children}:{children:React.ReactNode}){return <html lang="en-IN"><body><Header/>{children}<Footer/><WhatsApp/></body></html>}
