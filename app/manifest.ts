@@ -1,1 +1,2 @@
+export const dynamic = "force-static";
 import type {MetadataRoute} from "next";export default function manifest():MetadataRoute.Manifest{return{name:"Bobby Digital Studio",short_name:"Bobby Digital",description:"Photography and videography in Ahmedabad",start_url:"/",display:"standalone",background_color:"#f7f5f1",theme_color:"#171717",icons:[]};}
